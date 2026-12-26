@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emmanuel Homes and Properties | Real Estate Agent in Festac Town, Lagos</title>
+<meta name="description" content="Emmanuel Homes and Properties - 5.0 rated real estate agent in Festac Town, Lagos. Property sales, rentals and management. Open 24 hours. Call 0815 686 1005.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{navy:'#0B1F3A',emerald2:'#0E7C5B',gold:'#C9A227'},fontFamily:{serif:['"Playfair Display"','serif'],sans:['Inter','sans-serif']}}}}
+</script>
+<style>
+html{scroll-behavior:smooth}body{font-family:Inter,sans-serif}
+.reveal{opacity:0;transform:translateY(28px);transition:all .8s ease}.reveal.visible{opacity:1;transform:none}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}.hero-slide.active{opacity:1}
+.hero-slide img{width:100%;height:100%;object-fit:cover}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.floaty{animation:floaty 3s ease-in-out infinite}
+@keyframes pulseRing{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.wa-pulse{animation:pulseRing 2s infinite}
+input[type=range]{accent-color:#0E7C5B}
+.faq-body{max-height:0;overflow:hidden;transition:max-height .4s ease}
+</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<!-- HEADER -->
+<header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-navy/95 backdrop-blur text-white shadow">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3">
+      <span class="w-11 h-11 rounded-xl bg-gold text-navy flex items-center justify-center text-xl"><i class="fa-solid fa-house"></i></span>
+      <span class="leading-tight"><span class="block font-serif font-bold text-lg">Emmanuel Homes</span><span class="block text-xs tracking-widest text-gold">AND PROPERTIES</span></span>
+    </a>
+    <nav class="hidden md:flex gap-7 text-sm font-semibold">
+      <a href="#services" class="hover:text-gold">Services</a><a href="#listings" class="hover:text-gold">Listings</a>
+      <a href="#calculator" class="hover:text-gold">Calculator</a><a href="#reviews" class="hover:text-gold">Reviews</a><a href="#contact" class="hover:text-gold">Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:+2348156861005" class="hidden sm:inline-flex bg-gold text-navy font-bold px-4 py-2 rounded-full text-sm"><i class="fa-solid fa-phone mr-2"></i>0815 686 1005</a>
+      <button id="menuBtn" class="md:hidden text-2xl px-2"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 flex flex-col gap-3 font-semibold">
+    <a href="#services">Services</a><a href="#listings">Listings</a><a href="#calculator">Calculator</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    <a href="tel:+2348156861005" class="text-gold">Call 0815 686 1005</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center overflow-hidden bg-navy text-white">
+  <div class="hero-slide active"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1800" alt="Luxury home"></div>
+  <div class="hero-slide"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1800" alt="Modern interior"></div>
+  <div class="hero-slide"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1800" alt="House keys"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/75 to-navy/30"></div>
+  <div class="relative max-w-7xl mx-auto px-4 pt-32 pb-20">
+    <span class="inline-flex items-center gap-2 bg-white/10 border border-white/20 px-4 py-2 rounded-full text-sm">
+      <span class="text-gold">★★★★★</span> <b>5.0</b> rated · Festac Town, Lagos · <span id="openStatus" class="text-emerald-300 font-bold">● Open Now</span>
+    </span>
+    <h1 class="font-serif text-5xl md:text-7xl font-bold leading-tight mt-6">Find a home<br>you will <span id="rotator" class="text-gold">love.</span></h1>
+    <p class="mt-5 text-lg text-slate-200 max-w-xl">Emmanuel Homes and Properties helps you buy, rent and manage homes in Festac Town and across Lagos — with honest guidance, 24 hours a day.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="#listings" class="bg-emerald2 hover:bg-emerald-700 px-7 py-4 rounded-full font-bold">Browse Properties <i class="fa-solid fa-arrow-right ml-2"></i></a>
+      <a target="_blank" href="https://wa.me/2348156861005?text=Hello%20Emmanuel%20Homes%20and%20Properties%2C%20I%20need%20help%20finding%20a%20property." class="bg-white text-navy px-7 py-4 rounded-full font-bold"><i class="fa-brands fa-whatsapp text-emerald-600 mr-2"></i>Chat on WhatsApp</a>
+    </div>
+    <div class="grid grid-cols-3 max-w-lg gap-4 mt-12 text-center">
+      <div><p class="text-3xl font-extrabold text-gold"><span class="counter" data-target="24">0</span>/7</p><p class="text-xs text-slate-300">ALWAYS OPEN</p></div>
+      <div><p class="text-3xl font-extrabold text-gold"><span class="counter" data-target="5">0</span>.0★</p><p class="text-xs text-slate-300">GOOGLE RATING</p></div>
+      <div><p class="text-3xl font-extrabold text-gold"><span class="counter" data-target="100">0</span>%</p><p class="text-xs text-slate-300">CLIENT FOCUS</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="max-w-7xl mx-auto px-4 py-20">
+  <p class="text-emerald2 font-bold tracking-widest text-sm reveal">WHAT WE DO</p>
+  <h2 class="font-serif text-4xl md:text-5xl font-bold text-navy mt-2 reveal">Our Top 3 Services</h2>
+  <div class="grid md:grid-cols-3 gap-6 mt-10">
+    <div class="bg-white rounded-3xl p-8 shadow hover:-translate-y-2 transition reveal"><div class="w-14 h-14 bg-emerald-100 text-emerald2 rounded-2xl flex items-center justify-center text-2xl"><i class="fa-solid fa-key"></i></div><h3 class="font-bold text-xl mt-5">Property Sales</h3><p class="text-slate-600 mt-2">Buying or selling a home or land in Festac Town and across Lagos, handled with care from inspection to documentation.</p><a target="_blank" href="https://wa.me/2348156861005?text=Hello%2C%20I%20want%20to%20buy%2Fsell%20a%20property." class="text-emerald2 font-bold inline-block mt-4">Enquire →</a></div>
+    <div class="bg-navy text-white rounded-3xl p-8 shadow hover:-translate-y-2 transition reveal"><div class="w-14 h-14 bg-gold text-navy rounded-2xl flex items-center justify-center text-2xl"><i class="fa-solid fa-building"></i></div><h3 class="font-bold text-xl mt-5">Rentals &amp; Letting</h3><p class="text-slate-300 mt-2">Flats, duplexes and shops for rent. Tell us your budget and area, and we will match you with options that fit.</p><a href="#listings" class="text-gold font-bold inline-block mt-4">See rentals →</a></div>
+    <div class="bg-white rounded-3xl p-8 shadow hover:-translate-y-2 transition reveal"><div class="w-14 h-14 bg-amber-100 text-gold rounded-2xl flex items-center justify-center text-2xl"><i class="fa-solid fa-handshake"></i></div><h3 class="font-bold text-xl mt-5">Management &amp; Advisory</h3><p class="text-slate-600 mt-2">Property management and trusted advice on inspections, paperwork and getting value for your money.</p><a target="_blank" href="https://wa.me/2348156861005?text=Hello%2C%20I%20need%20property%20management%20advice." class="text-emerald2 font-bold inline-block mt-4">Enquire →</a></div>
+  </div>
+</section>
+
+<!-- LISTINGS -->
+<section id="listings" class="bg-white py-20">
+  <div class="max-w-7xl mx-auto px-4">
+    <p class="text-emerald2 font-bold tracking-widest text-sm reveal">FEATURED PROPERTIES</p>
+    <h2 class="font-serif text-4xl md:text-5xl font-bold text-navy mt-2 reveal">Search Live Listings</h2>
+    <p class="text-slate-500 mt-2 reveal">Sample listings — replace with your real properties in the <code>listings</code> list in the code.</p>
+
+    <div class="bg-slate-50 border rounded-3xl p-4 mt-8 grid md:grid-cols-5 gap-3 reveal">
+      <input id="search" placeholder="🔍 Search area or title..." class="border rounded-xl px-4 py-3 w-full">
+      <select id="typeFilter" class="border rounded-xl px-4 py-3"><option value="">All Types</option><option>Flat</option><option>Duplex</option><option>Bungalow</option><option>Shop</option></select>
+      <select id="dealFilter" class="border rounded-xl px-4 py-3"><option value="">Sale &amp; Rent</option><option>For Sale</option><option>For Rent</option></select>
+      <select id="bedFilter" class="border rounded-xl px-4 py-3"><option value="0">Any Bedrooms</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select>
+      <select id="sort" class="border rounded-xl px-4 py-3"><option value="">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select>
+    </div>
+    <p id="resultCount" class="mt-4 text-sm font-semibold text-slate-500"></p>
+    <div id="listingGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-4"></div>
+    <p id="noResults" class="hidden text-center py-16 text-slate-500">No property matches. <a class="text-emerald2 font-bold" target="_blank" href="https://wa.me/2348156861005?text=Hello%2C%20I%20couldn%27t%20find%20what%20I%20need%20on%20your%20website.">Ask us on WhatsApp →</a></p>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section id="calculator" class="max-w-7xl mx-auto px-4 py-20 grid lg:grid-cols-2 gap-10 items-center">
+  <div class="reveal">
+    <p class="text-emerald2 font-bold tracking-widest text-sm">PLAN YOUR BUDGET</p>
+    <h2 class="font-serif text-4xl md:text-5xl font-bold text-navy mt-2">Mortgage Calculator</h2>
+    <p class="text-slate-600 mt-3">Drag the sliders and see your estimated monthly payment update instantly.</p>
+    <img class="rounded-3xl mt-6 h-64 w-full object-cover shadow" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200" alt="Modern living room">
+  </div>
+  <div class="bg-navy text-white rounded-3xl p-8 shadow-xl reveal">
+    <label class="text-sm font-semibold">Property Price: <span id="priceLabel" class="text-gold"></span></label>
+    <input id="price" type="range" min="5000000" max="300000000" step="1000000" value="60000000" class="w-full my-3">
+    <label class="text-sm font-semibold">Deposit: <span id="depositLabel" class="text-gold"></span></label>
+    <input id="deposit" type="range" min="0" max="80" value="20" class="w-full my-3">
+    <label class="text-sm font-semibold">Interest Rate: <span id="rateLabel" class="text-gold"></span></label>
+    <input id="rate" type="range" min="5" max="30" step="0.5" value="18" class="w-full my-3">
+    <label class="text-sm font-semibold">Term: <span id="termLabel" class="text-gold"></span></label>
+    <input id="term" type="range" min="1" max="30" value="15" class="w-full my-3">
+    <div class="bg-white/10 rounded-2xl p-5 mt-4 text-center">
+      <p class="text-sm text-slate-300">Estimated Monthly Payment</p>
+      <p id="monthly" class="text-4xl font-extrabold text-gold mt-1">₦0</p>
+      <p id="loanInfo" class="text-xs text-slate-300 mt-2"></p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="bg-navy text-white py-20">
+  <div class="max-w-4xl mx-auto px-4 text-center reveal">
+    <p class="text-gold font-bold tracking-widest text-sm">CUSTOMER REVIEW</p>
+    <div class="text-gold text-4xl mt-4">★★★★★</div>
+    <p class="font-serif text-3xl md:text-4xl mt-4">“I really like his services”</p>
+    <div class="flex items-center justify-center gap-3 mt-6">
+      <span class="w-12 h-12 rounded-full bg-gold text-navy font-extrabold flex items-center justify-center">DL</span>
+      <span class="text-left"><b class="block">Danny Little</b><span class="text-slate-300 text-sm">Google Review · a year ago · 5.0 rating</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ + ENQUIRY -->
+<section class="max-w-7xl mx-auto px-4 py-20 grid lg:grid-cols-2 gap-10">
+  <div class="reveal">
+    <h2 class="font-serif text-4xl font-bold text-navy">Frequently Asked Questions</h2>
+    <div class="mt-6 space-y-3" id="faq"></div>
+  </div>
+  <form id="enquiryForm" class="bg-white rounded-3xl shadow p-8 reveal">
+    <h2 class="font-serif text-3xl font-bold text-navy">Book an Inspection</h2>
+    <p class="text-slate-500 text-sm mt-1">Fill this in and it opens WhatsApp with your details ready to send.</p>
+    <input required id="fName" placeholder="Your name *" class="border rounded-xl px-4 py-3 w-full mt-5">
+    <input required id="fPhone" placeholder="Your phone number *" class="border rounded-xl px-4 py-3 w-full mt-3">
+    <select id="fInterest" class="border rounded-xl px-4 py-3 w-full mt-3"><option>I want to buy</option><option>I want to rent</option><option>I want to sell</option><option>Property management</option></select>
+    <div class="grid grid-cols-2 gap-3 mt-3"><input type="date" id="fDate" class="border rounded-xl px-4 py-3"><input type="time" id="fTime" class="border rounded-xl px-4 py-3"></div>
+    <textarea id="fMsg" placeholder="Tell us what you are looking for (area, budget, bedrooms)..." class="border rounded-xl px-4 py-3 w-full mt-3" rows="3"></textarea>
+    <button class="w-full bg-emerald2 text-white font-bold py-4 rounded-full mt-4 hover:bg-emerald-700"><i class="fa-brands fa-whatsapp mr-2"></i>Send via WhatsApp</button>
+    <p id="formMsg" class="text-emerald2 font-semibold text-sm mt-3 text-center"></p>
+  </form>
+</section>
+
+<!-- CONTACT / HOURS -->
+<section id="contact" class="bg-white py-20">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-6">
+    <div class="bg-slate-50 rounded-3xl p-8 reveal"><i class="fa-solid fa-location-dot text-emerald2 text-3xl"></i><h3 class="font-bold text-xl mt-4">Visit Us</h3><p class="text-slate-600 mt-2">Flat 14, Block 1 21 Road, M Cl,<br>Festac Town, Lagos 100001, Lagos<br><span class="text-sm">Plus code: F7CR+7M Lagos</span></p><a target="_blank" class="text-emerald2 font-bold inline-block mt-3" href="https://www.google.com/maps/search/?api=1&query=Emmanuel+Homes+and+Properties+Festac+Town+Lagos">Get Directions →</a></div>
+    <div class="bg-slate-50 rounded-3xl p-8 reveal"><i class="fa-solid fa-clock text-emerald2 text-3xl"></i><h3 class="font-bold text-xl mt-4">Opening Hours</h3><p class="mt-2"><span class="bg-emerald-100 text-emerald-800 font-bold px-3 py-1 rounded-full text-sm">● Open 24 Hours</span></p><ul class="text-slate-600 mt-3 space-y-1 text-sm" id="hoursList"></ul><p class="text-xs text-slate-400 mt-2">Public holidays may affect these hours.</p></div>
+    <div class="bg-navy text-white rounded-3xl p-8 reveal"><i class="fa-solid fa-phone text-gold text-3xl"></i><h3 class="font-bold text-xl mt-4">Call or Chat</h3><p class="text-slate-300 mt-2">We reply fast, day or night.</p><a href="tel:+2348156861005" class="block bg-gold text-navy text-center font-bold py-3 rounded-full mt-4">Call 0815 686 1005</a><a target="_blank" href="https://wa.me/2348156861005" class="block bg-emerald2 text-center font-bold py-3 rounded-full mt-3">WhatsApp Us</a></div>
+  </div>
+</section>
+
+<footer class="bg-navy text-slate-300 py-10 text-center px-4">
+  <p class="font-serif text-white text-xl font-bold">Emmanuel Homes and Properties</p>
+  <p class="text-sm mt-2">Flat 14, Block 1 21 Road, M Cl, Festac Town, Lagos · 0815 686 1005 · Open 24 Hours</p>
+  <p class="text-xs mt-4">© <span id="year"></span> Emmanuel Homes and Properties. All rights reserved.</p>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a target="_blank" href="https://wa.me/2348156861005?text=Hello%20Emmanuel%20Homes%20and%20Properties%2C%20I%20need%20help%20finding%20a%20property." aria-label="Chat on WhatsApp" class="wa-pulse floaty fixed bottom-6 right-6 z-50 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center text-3xl shadow-2xl"><i class="fa-brands fa-whatsapp"></i></a>
+<button id="topBtn" class="hidden fixed bottom-24 right-8 z-50 w-11 h-11 bg-navy text-white rounded-full shadow"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- LISTING MODAL -->
+<div id="modal" class="hidden fixed inset-0 z-[60] bg-black/70 flex items-center justify-center p-4">
+  <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden max-h-[90vh] overflow-y-auto">
+    <img id="mImg" class="h-64 w-full object-cover" alt="">
+    <div class="p-6">
+      <div class="flex justify-between items-start"><h3 id="mTitle" class="font-bold text-2xl text-navy"></h3><button onclick="closeModal()" class="text-2xl">✕</button></div>
+      <p id="mMeta" class="text-slate-500 mt-1"></p><p id="mPrice" class="text-emerald2 font-extrabold text-2xl mt-3"></p>
+      <p id="mDesc" class="text-slate-600 mt-3"></p>
+      <a id="mWa" target="_blank" class="block text-center bg-emerald2 text-white font-bold py-4 rounded-full mt-5"><i class="fa-brands fa-whatsapp mr-2"></i>Enquire on WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const WA='2348156861005', naira=n=>'₦'+Number(n).toLocaleString('en-NG');
+document.getElementById('year').textContent=new Date().getFullYear();
+
+/* Mobile menu + header + back to top */
+const menu=document.getElementById('mobileMenu');
+document.getElementById('menuBtn').onclick=()=>menu.classList.toggle('hidden');
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.add('hidden'));
+const topBtn=document.getElementById('topBtn');
+addEventListener('scroll',()=>{topBtn.classList.toggle('hidden',scrollY<600)});
+topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+/* Hero slideshow + rotating word */
+let slide=0;const slides=document.querySelectorAll('.hero-slide');
+setInterval(()=>{slides[slide].classList.remove('active');slide=(slide+1)%slides.length;slides[slide].classList.add('active')},4500);
+const words=['love.','trust.','call home.','afford.'];let wi=0;
+setInterval(()=>{wi=(wi+1)%words.length;document.getElementById('rotator').textContent=words[wi]},2200);
+
+/* Scroll reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');
+  e.target.querySelectorAll('.counter').forEach(c=>{let t=+c.dataset.target,v=0;const iv=setInterval(()=>{v++;c.textContent=v;if(v>=t)clearInterval(iv)},30)});io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal,section').forEach(el=>io.observe(el));
+
+/* Opening hours */
+const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],today=new Date().getDay();
+document.getElementById('hoursList').innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d===today?'font-bold text-navy':''}">${days[d]} ${d===today?'(Today)':''} — Open 24 hours</li>`).join('');
+
+/* LISTINGS - edit these with real properties */
+const listings=[
+ {title:'3 Bedroom Flat, 21 Road',area:'21 Road, Festac Town',type:'Flat',deal:'For Rent',beds:3,baths:3,price:1800000,per:'/year',img:'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1000',desc:'Spacious, well-ventilated flat in a quiet close. Prepaid meter, water running, close to the road.'},
+ {title:'4 Bedroom Duplex, 2nd Avenue',area:'2nd Avenue, Festac Town',type:'Duplex',deal:'For Sale',beds:4,baths:5,price:95000000,per:'',img:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000',desc:'Beautiful duplex with BQ, ample parking and good title documents. Inspection available any day.'},
+ {title:'2 Bedroom Flat, 7th Avenue',area:'7th Avenue, Festac Town',type:'Flat',deal:'For Rent',beds:2,baths:2,price:1200000,per:'/year',img:'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1000',desc:'Neat 2 bedroom flat, tiled throughout, in a secure compound near shops and transport.'},
+ {title:'5 Bedroom Duplex, Amuwo Odofin',area:'Amuwo Odofin, Lagos',type:'Duplex',deal:'For Sale',beds:5,baths:6,price:140000000,per:'',img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000',desc:'Luxury family duplex with fitted kitchen, family lounge and CCTV-ready wiring.'},
+ {title:'3 Bedroom Bungalow, Festac',area:'Festac Town, Lagos',type:'Bungalow',deal:'For Sale',beds:3,baths:3,price:55000000,per:'',img:'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1000',desc:'Solid bungalow on a good plot, ideal for a family or redevelopment.'},
+ {title:'Shop Space, 21 Road',area:'21 Road, Festac Town',type:'Shop',deal:'For Rent',beds:0,baths:1,price:600000,per:'/year',img:'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000',desc:'Busy-location shop with high foot traffic. Perfect for retail or office use.'}
+];
+const grid=document.getElementById('listingGrid');
+function render(){
+  const q=document.getElementById('search').value.toLowerCase(),t=document.getElementById('typeFilter').value,
+        d=document.getElementById('dealFilter').value,b=+document.getElementById('bedFilter').value,s=document.getElementById('sort').value;
+  let list=listings.filter(x=>(x.title+' '+x.area).toLowerCase().includes(q)&&(!t||x.type===t)&&(!d||x.deal===d)&&x.beds>=b);
+  if(s==='low')list.sort((a,c)=>a.price-c.price); if(s==='high')list.sort((a,c)=>c.price-a.price);
+  document.getElementById('resultCount').textContent=list.length+' propert'+(list.length===1?'y':'ies')+' found';
+  document.getElementById('noResults').classList.toggle('hidden',list.length>0);
+  grid.innerHTML=list.map(x=>{const i=listings.indexOf(x);return `
+   <article class="bg-slate-50 rounded-3xl overflow-hidden shadow hover:shadow-xl hover:-translate-y-1 transition cursor-pointer" onclick="openModal(${i})">
+     <div class="relative"><img src="${x.img}" class="h-52 w-full object-cover" alt="${x.title}">
+     <span class="absolute top-3 left-3 ${x.deal==='For Sale'?'bg-gold text-navy':'bg-emerald2 text-white'} text-xs font-bold px-3 py-1 rounded-full">${x.deal}</span></div>
+     <div class="p-5"><h3 class="font-bold text-navy">${x.title}</h3><p class="text-sm text-slate-500"><i class="fa-solid fa-location-dot"></i> ${x.area}</p>
+     <p class="text-sm mt-2">🛏 ${x.beds} Beds &nbsp; 🛁 ${x.baths} Baths &nbsp; 🏠 ${x.type}</p>
+     <p class="text-emerald2 font-extrabold text-xl mt-3">${naira(x.price)}<span class="text-sm text-slate-500">${x.per}</span></p></div>
+   </article>`}).join('');
+}
+['search','typeFilter','dealFilter','bedFilter','sort'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+render();
+function openModal(i){const x=listings[i];
+  mImg.src=x.img;mTitle.textContent=x.title;mMeta.textContent=`📍 ${x.area} · 🛏 ${x.beds} Beds · 🛁 ${x.baths} Baths · ${x.type} · ${x.deal}`;
+  mPrice.textContent=naira(x.price)+x.per;mDesc.textContent=x.desc;
+  mWa.href=`https://wa.me/${WA}?text=${encodeURIComponent('Hello Emmanuel Homes, I am interested in: '+x.title+' ('+naira(x.price)+x.per+'). Is it still available?')}`;
+  document.getElementById('modal').classList.remove('hidden');}
+function closeModal(){document.getElementById('modal').classList.add('hidden')}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+
+/* Calculator */
+function calc(){
+  const p=+price.value,dep=+deposit.value,r=+rate.value/100/12,n=+term.value*12,loan=p*(1-dep/100);
+  priceLabel.textContent=naira(p);depositLabel.textContent=dep+'% ('+naira(p*dep/100)+')';
+  rateLabel.textContent=rate.value+'%';termLabel.textContent=term.value+' years';
+  const m=r?loan*r/(1-Math.pow(1+r,-n)):loan/n;
+  monthly.textContent=naira(Math.round(m));
+  loanInfo.textContent='Loan amount: '+naira(Math.round(loan))+' over '+term.value+' years';
+}
+['price','deposit','rate','term'].forEach(id=>document.getElementById(id).addEventListener('input',calc));calc();
+
+/* FAQ */
+const faqs=[['Are you really open 24 hours?','Yes. Call or WhatsApp 0815 686 1005 any time, day or night. Public holidays may affect physical office hours.'],
+['Where are you located?','Flat 14, Block 1 21 Road, M Cl, Festac Town, Lagos 100001.'],
+['Can I book an inspection?','Yes — use the booking form on this page or message us on WhatsApp and we will arrange a convenient time.'],
+['Do you help with documentation?','Yes, we guide you through inspection, paperwork and verification so you can transact with confidence.']];
+document.getElementById('faq').innerHTML=faqs.map(f=>`
+ <div class="bg-white rounded-2xl shadow"><button class="faq-btn w-full text-left font-bold text-navy px-5 py-4 flex justify-between">${f[0]}<span>+</span></button>
+ <div class="faq-body px-5"><p class="pb-4 text-slate-600">${f[1]}</p></div></div>`).join('');
+document.querySelectorAll('.faq-btn').forEach(btn=>btn.onclick=()=>{
+  const body=btn.nextElementSibling,open=body.style.maxHeight&&body.style.maxHeight!=='0px';
+  document.querySelectorAll('.faq-body').forEach(x=>x.style.maxHeight='0px');
+  body.style.maxHeight=open?'0px':body.scrollHeight+'px';});
+
+/* Enquiry form -> WhatsApp */
+document.getElementById('enquiryForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const msg=`Hello Emmanuel Homes and Properties,\n\nName: ${fName.value}\nPhone: ${fPhone.value}\nInterest: ${fInterest.value}\nPreferred inspection: ${fDate.value||'Any day'} ${fTime.value||''}\nMessage: ${fMsg.value||'-'}`;
+  document.getElementById('formMsg').textContent='Opening WhatsApp with your enquiry...';
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');
+});
+</script>
+</body>
+</html>
